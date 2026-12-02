@@ -208,6 +208,8 @@ nav {
   border-color: var(--black);
 }
 
+a.badge { text-decoration: none; }
+
 /* ── MORE COMING ── */
 .more-coming {
   max-width: 960px;
